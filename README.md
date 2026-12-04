@@ -1,5 +1,7 @@
 # T3 — To-Do List and Time Tracker
 
+**Mission:** To give anyone, especially busy consultants a simple, free, command-line tool for organizing projects, tracking tasks, and managing their time.
+
 T3 is a Python-based command-line application that helps you organize projects, tasks, and the time you spend on them. It's built for anyone who wants a simple, no-fuss way to keep track of what they're working on like a consultant juggling multiple clients.
 
 T3 organizes everything into two parts:
